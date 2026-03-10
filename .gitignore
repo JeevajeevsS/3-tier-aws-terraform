@@ -1,0 +1,23 @@
+# Terraform state files
+*.tfstate
+*.tfstate.backup
+*.tfstate.*
+
+# Terraform plan files
+tfplan
+
+# Terraform directory
+.terraform/
+.terraform.lock.hcl
+
+# Sensitive files
+*.pem
+*.key
+terraform.tfvars
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
