@@ -1,9 +1,23 @@
-*.tfvars
+# Terraform state files
 *.tfstate
 *.tfstate.*
-.terraform/
-*.pem
+*.tfstate.backup
 
+# Terraform plan files
+tfplan
+
+# Terraform directory
+.terraform/
+
+# Terraform lock file
 .terraform.lock.hcl
+
+# Sensitive files
+*.pem
+*.tfvars
+
+# Logs
 crash.log
+
+# VS Code
 .vscode/
